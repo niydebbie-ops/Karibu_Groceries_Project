@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Director Dashboard</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+     <div class="dashboard-menu">
+    <a href="#">Director Dashboard </a>
+    <a href="#" onclick="logout()">Logout</a>
+</div>
+</header>
+
+<div class="container">
+
+ <!-- OVERVIEW SECTION -->
+<section class="overview">
+    <div class="card">
+        <h3>Total Sales (UGX)</h3>
+        <p id="totalSales">Loading...</p>
+    </div>
+    <div class="card">
+        <h3>Total Credit Sales (UGX)</h3>
+        <p id="totalCredit">Loading...</p>
+    </div>
+    <div class="card">
+        <h3>Total Stock (KG)</h3>
+        <p id="totalStock">Loading...</p>
+    </div>
+    <div class="card">
+        <h3>Top Selling Produce</h3>
+        <p id="topProduce">Loading...</p>
+    </div>
+</section>
+
+    <h2>Branch-wise Sales</h2>
+    <div class="table-wrapper">
+        <table id="branchTable">
+            <thead>
+                <tr>
+                    <th>Branch</th>
+                    <th>Total Sales (UGX)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- JS dynamically inserts branch data -->
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="../js/main.js"></script>
+<script>
+checkLogin();
+loadDirectorDashboard();
+</script>
+
+</body>
+</html>

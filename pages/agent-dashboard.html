@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agent Dashboard</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="dashboard-menu">
+    <a href="#">Agent Dashboard </a>
+    <a href="#" onclick="logout()">Logout</a>
+</div>
+</header>
+
+<div class="container">
+
+    <h2>Record Cash Sale</h2>
+    <div class="section-box">
+        <form class="form-grid">
+            <div>
+                <label>Produce Name</label>
+                <input type="text" id="saleProduce">
+            </div>
+            <div>
+                <label>Kgs Sold</label>
+                <input type="number" id="saleKgs">
+            </div>
+            <div>
+                <label>Amount Paid (UGX)</label>
+                <input type="number" id="saleAmount">
+            </div>
+            <div>
+                <label>Buyer Name</label>
+                <input type="text" id="saleBuyer">
+            </div>
+            <div>
+                <label>Branch</label>
+                <input type="text" id="saleBranch">
+            </div>
+        </form>
+
+        <div class="actions">
+            <button id="recordSaleBtn">Record Sale</button>
+        </div>
+    </div>
+
+    <h2>Record Credit Sale</h2>
+    <div class="section-box">
+        <form class="form-grid">
+            <div>
+                <label>Buyer Name</label>
+                <input type="text" id="creditBuyer">
+            </div>
+            <div>
+                <label>NIN</label>
+                <input type="text" id="creditNIN">
+            </div>
+            <div>
+                <label>Location</label>
+                <input type="text" id="creditLocation">
+            </div>
+            <div>
+                <label>Contact</label>
+                <input type="text" id="creditContact">
+            </div>
+            <div>
+                <label>Amount Due (UGX)</label>
+                <input type="number" id="creditAmount">
+            </div>
+            <div>
+                <label>Produce Name</label>
+                <input type="text" id="creditProduce">
+            </div>
+            <div>
+                <label>Tonnage</label>
+                <input type="number" id="creditTonnage">
+            </div>
+        </form>
+
+        <div class="actions">
+            <button id="recordCreditBtn">Record Credit Sale</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="../js/main.js"></script>
+<script>
+checkLogin();
+document.getElementById("recordSaleBtn").addEventListener("click", recordSale);
+document.getElementById("recordCreditBtn").addEventListener("click", recordCredit);
+</script>
+
+</body>
+</html>

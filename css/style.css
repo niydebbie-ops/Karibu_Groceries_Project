@@ -1,0 +1,518 @@
+
+/* =====================================================
+   GLOBAL RESET & THEME
+===================================================== */
+:root {
+    --primary: #1e7e34;
+    --primary-dark: #16652a;
+    --bg-light: #f4f6f9;
+    --text-dark: #333;
+    --border-light: #e6e6e6;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", system-ui, Arial, sans-serif;
+}
+
+body {
+    background: var(--bg-light);
+    color: var(--text-dark);
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* =====================================================
+   HEADER & NAVIGATION
+===================================================== */
+header {
+    background: var(--primary);
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+}
+
+header nav {
+    margin-left: auto;       /* push nav to the right */
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 0;
+    font-weight: 500;
+}
+
+nav a:hover {
+    opacity: 0.85;
+}
+
+nav a.btn-login {
+    background: white;
+    color: var(--primary);
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+/* =====================================================
+   LOGO ONLY ON INDEX PAGE
+===================================================== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #2e7d32;
+    color: #fff;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+.logo img {
+    width: 150px;
+    height: 100px;
+}
+
+.logo h1 {
+    font-size: 20px;
+    font-weight: 600;}
+
+
+/* =====================================================
+   PAGE CONTAINER
+===================================================== */
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* =====================================================
+   HEADINGS
+===================================================== */
+h2 {
+    margin-bottom: 20px;
+    color: var(--primary);
+    border-bottom: 2px solid var(--border-light);
+    padding-bottom: 8px;
+}
+
+/* =====================================================
+   DASHBOARD CARDS/Overview
+===================================================== */
+.overview {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.overview .card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    border-left: 6px solid var(--primary);
+}
+
+.overview .card h3 {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.overview .card p {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+/* =====================================================
+   FORMS (ALL PAGES)
+===================================================== */
+.section-box {
+    margin-bottom: 30px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+label {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 5px;
+    display: block;
+}
+
+input {
+    width: 100%;
+    padding: 11px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: var(--primary-dark);
+}
+
+.actions {
+    margin-top: 15px;
+    text-align: right;
+}
+
+/* =====================================================
+   TABLES – MODERN DESIGN
+===================================================== */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+thead {
+    background: linear-gradient(90deg, var(--primary), #28a745);
+}
+
+thead th {
+    color: white;
+    padding: 14px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+tbody td {
+    padding: 13px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+tbody tr:nth-child(even) {
+    background: #f9fbfc;
+}
+
+tbody tr:hover {
+    background: #eef8f0;
+}
+
+/* Numeric columns */
+.amount,
+.kgs,
+.price {
+    text-align: right;
+    font-weight: 600;
+}
+
+/* =====================================================
+   STATUS BADGES
+===================================================== */
+.status {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: white;
+    font-weight: 600;
+}
+
+.status-paid { background: var(--primary); }
+.status-pending { background: #f0ad4e; }
+.status-overdue { background: #dc3545; }
+
+/* =====================================================
+   LOGIN PAGE
+===================================================== */
+body.login-body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, var(--primary), #28a745);
+}
+
+.login-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.login-card {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    width: 360px;
+    text-align: center;
+}
+
+.login-card h2 {
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.login-subtitle {
+    color: #555;
+    margin-bottom: 20px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.input-group {
+    margin-bottom: 16px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+.login-card .btn-primary {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+}
+
+.back-home {
+    margin-top: 12px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.back-home a {
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.back-home a:hover {
+    text-decoration: underline;
+}
+
+/* =====================================================
+   INDEX PAGE (HERO & FEATURES)
+===================================================== */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 50px 30px 50px;
+    gap: 40px;
+    background: linear-gradient(135deg, #e6f4ea, #ffffff);
+}
+
+.hero-text {
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    color: #444;
+}
+
+.hero-text .btn-primary {
+    display: inline-block;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 8px;
+    background: var(--primary);
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.hero-text .btn-primary:hover {
+    background: var(--primary-dark);
+}
+
+.hero-image {
+    flex: 1;
+    text-align: right;
+}
+
+.hero-image img {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Features Section */
+.features {
+    padding: 40px 50px;
+    text-align: center;
+    background: #f9f9f9;
+    margin-top: -20px;
+}
+
+.features h2 {
+    margin-bottom: 35px;
+    font-size: 28px;
+    color: var(--primary);
+}
+
+.feature-cards {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.feature-cards .card {
+    background: #28a745;
+    padding: 25px 20px;
+    border-radius: 12px;
+    width: 260px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-cards .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.feature-cards .card img {
+    height: 120px;
+    margin-bottom: 50px;
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #777;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+@media (max-width: 992px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 30px 30px 30px;
+    }
+
+    .hero-text {
+        max-width: 100%;
+        margin-bottom: 25px;
+    }
+
+    .hero-image {
+        text-align: center;
+    }
+
+    .hero-image img {
+        max-width: 80%;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 20px;
+    }
+
+    header .logo {
+        max-width: 120px;
+        margin-bottom: 10px;
+    }
+
+    header nav {
+        margin-left: 0;
+        width: 100%;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .container {
+        margin: 15px;
+    }
+
+    .actions {
+        text-align: center;
+    }
+
+    .features {
+        padding: 30px 20px;
+    }
+
+    .feature-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}

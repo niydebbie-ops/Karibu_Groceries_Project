@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Credit Sales</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+     <div class="dashboard-menu">
+    <a href="#">KGL Credit-Sales </a>
+    <a href="#" onclick="logout()">Logout</a>
+</div>
+</header>
+
+<div class="container">
+    <h2>Credit / Deferred Sales</h2>
+
+    <div class="section-box">
+        <form class="form-grid">
+
+            <div>
+                <label>Buyer Name</label>
+                <input type="text">
+            </div>
+
+            <div>
+                <label>National ID (NIN)</label>
+                <input type="text">
+            </div>
+
+            <div>
+                <label>Produce Name</label>
+                <input type="text">
+            </div>
+
+            <div>
+                <label>Tonnage (KG)</label>
+                <input type="number">
+            </div>
+
+            <div>
+                <label>Amount Due (UGX)</label>
+                <input type="number">
+            </div>
+
+            <div>
+                <label>Due Date</label>
+                <input type="date">
+            </div>
+
+        </form>
+
+        <div class="actions">
+            <button>Save Credit Sale</button>
+        </div>
+    </div>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Buyer</th>
+                    <th>Produce</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+            <tr>
+           <td data-label="Buyer"></td>
+           <td data-label="Produce"></td>
+           <td data-label="Amount" class="amount"></td>
+           <td data-label="Status"><span class="status status-pending"></span></td>
+                
+
+            </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+<script src="../js/main.js"></script>
+</body>
+</html>

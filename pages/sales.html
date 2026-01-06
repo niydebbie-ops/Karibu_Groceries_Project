@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Produce Sales</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+       <div class="dashboard-menu">
+    <a href="#" >KGL-Sales </a>
+    <a href="#" onclick="logout()">Logout</a>
+</div>
+</header>
+
+<div class="container">
+    <h2>Produce Sales</h2>
+
+    <div class="section-box">
+        <form class="form-grid">
+
+            <div>
+                <label>Produce Name</label>
+                <input type="text">
+            </div>
+
+            <div>
+                <label>Tonnage Sold (KG)</label>
+                <input type="number">
+            </div>
+
+            <div>
+                <label>Amount Paid (UGX)</label>
+                <input type="number">
+            </div>
+
+            <div>
+                <label>Buyer Name</label>
+                <input type="text">
+            </div>
+
+        </form>
+
+        <div class="actions">
+            <button>Record Sale</button>
+        </div>
+    </div>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Produce</th>
+                    <th>Kgs</th>
+                    <th>Buyer</th>
+                    <th>Amount</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- JS will dynamically insert sales rows here -->
+            </tbody>
+        </table>
+    </div>
+</div>
+<script src="../js/main.js"></script>
+</body>
+</html>

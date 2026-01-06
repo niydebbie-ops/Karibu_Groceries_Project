@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manager Dashboard</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+     <div class="dashboard-menu">
+    <a href="#">Manager Dashboard </a>
+    <a href="#" onclick="logout()">Logout</a>
+</div>
+</header>
+
+<div class="container">
+
+    <h2>Add Produce</h2>
+    <div class="section-box">
+        <form class="form-grid">
+            <div>
+                <label>Produce Name</label>
+                <input type="text" id="produceName">
+            </div>
+            <div>
+                <label>Produce Type</label>
+                <input type="text" id="produceType">
+            </div>
+            <div>
+                <label>Selling Price (UGX)</label>
+                <input type="number" id="producePrice">
+            </div>
+            <div>
+                <label>Total Kgs</label>
+                <input type="number" id="produceKgs">
+            </div>
+            <div>
+                <label>Branch</label>
+                <input type="text" id="produceBranch">
+            </div>
+        </form>
+
+        <div class="actions">
+            <button id="addProduceBtn">Add Produce</button>
+        </div>
+    </div>
+
+    <h2>All Produce</h2>
+    <div class="table-wrapper">
+        <table id="produceTable">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Type</th>
+                    <th>Price (UGX)</th>
+                    <th>Total Kgs</th>
+                    <th>Branch</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- JS dynamically inserts rows -->
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="../js/main.js"></script>
+<script>
+checkLogin();
+loadProduceTable();
+document.getElementById("addProduceBtn").addEventListener("click", addProduce);
+</script>
+
+</body>
+</html>
