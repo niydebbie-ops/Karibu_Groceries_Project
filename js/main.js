@@ -39,7 +39,7 @@ async function loadDirectorDashboard() {
         const tbody = document.getElementById("branchTable").querySelector("tbody");
         tbody.innerHTML = "";
         for (let branch in branches) {
-            const row = <tr><td>${branch}</td><td>${branches[branch]}</td></tr>;
+            //const row = '<tr><td>${branch}</td><td>${branches[branch]}</td></tr>';
             tbody.innerHTML += row;
         }
 
@@ -70,7 +70,7 @@ async function loadProduceTable() {
                 <td>${p.price}</td>
                 <td>${p.totalKgs}</td>
                 <td>${p.branch}</td>
-            </tr>;
+            </tr> ;
             tbody.innerHTML += row;
         });
     } catch (err) {
